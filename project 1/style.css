@@ -1,0 +1,59 @@
+/*for generating gradient there is one tool in online that is css gradient generator */
+body{
+    background: #902a9b;
+    background: linear-gradient(90deg,rgba(144, 42, 155, 0.81) 0%, rgba(201, 73, 199, 1) 50%, rgba(83, 206, 237, 1) 98%);
+    background-attachment: fixed;
+    margin: 0;
+    font-family:'Poppins',sans-serif;
+}
+#form {
+  width:400px;
+  margin:20vh auto 80px auto;
+  background-color: whitesmoke;
+  border-radius: 5px;
+  padding:30px;
+}
+h1{
+    text-align: center;
+    color:rgb(227, 29, 201);
+}
+button{
+    background-color: rgb(227, 29, 201);
+    color:white;
+    font-weight: bolder;
+    border-radius: 3px;
+    border: none;
+    padding:10px;
+    margin:20px 0px;
+    cursor:pointer;
+    font-size: 15px;
+    width:100%;
+}
+.inputgroup{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.inputgroup input{
+    border-radius: 5px;
+    margin-top: 20px;/* ethu en kuudthom na label ku input box ku gap venum la athu nala*/
+    font-size: 20px;
+    padding: 10px; /*ethu en kuduthom na antha text input box otti irunthathu athu nala*/
+    border:1px solid rgb(233, 123, 160);
+}
+
+.inputgroup input:focus{
+    outline:0; /*ethu ethukuna namma inputbox click panna athu block color la iruku namma previous border ra maraiku athu nala athu remove panna kuduthom */
+}
+.err {
+    color: rgb(242, 4, 4);
+    font-size: 16px;
+    margin-top: 5px;
+}
+.inputgroup.success input{
+    border-color: rgb(51, 216, 51);
+}
+.inputgroup.error input{
+    border-color:red
+}
